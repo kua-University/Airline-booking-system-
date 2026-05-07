@@ -1,0 +1,377 @@
+[20-Jan-2026 00:47:18 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in C:\xampp\htdocs\airline-system\register.php:74
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\register.php(74): mysqli->prepare('INSERT INTO pas...')
+#1 {main}
+  thrown in C:\xampp\htdocs\airline-system\register.php on line 74
+[20-Jan-2026 01:00:56 Europe/Berlin] PHP Fatal error:  Uncaught Error: mysqli_stmt::bind_param(): Argument #2 cannot be passed by reference in C:\xampp\htdocs\airline-system\register.php:84
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\airline-system\register.php on line 84
+[20-Jan-2026 01:01:22 Europe/Berlin] PHP Fatal error:  Uncaught Error: mysqli_stmt::bind_param(): Argument #2 cannot be passed by reference in C:\xampp\htdocs\airline-system\register.php:84
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\airline-system\register.php on line 84
+[20-Jan-2026 01:02:42 Europe/Berlin] PHP Fatal error:  Uncaught Error: mysqli_stmt::bind_param(): Argument #2 cannot be passed by reference in C:\xampp\htdocs\airline-system\register.php:84
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\airline-system\register.php on line 84
+[20-Jan-2026 01:08:30 Europe/Berlin] PHP Fatal error:  Uncaught Error: mysqli_stmt::bind_param(): Argument #2 cannot be passed by reference in C:\xampp\htdocs\airline-system\register.php:84
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\airline-system\register.php on line 84
+[20-Jan-2026 01:10:07 Europe/Berlin] PHP Fatal error:  Uncaught Error: mysqli_stmt::bind_param(): Argument #2 cannot be passed by reference in C:\xampp\htdocs\airline-system\register.php:84
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\airline-system\register.php on line 84
+[20-Jan-2026 01:10:07 Europe/Berlin] PHP Fatal error:  Uncaught Error: mysqli_stmt::bind_param(): Argument #2 cannot be passed by reference in C:\xampp\htdocs\airline-system\register.php:84
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\airline-system\register.php on line 84
+[20-Jan-2026 01:12:27 Europe/Berlin] PHP Fatal error:  Uncaught Error: mysqli_stmt::bind_param(): Argument #2 cannot be passed by reference in C:\xampp\htdocs\airline-system\register.php:84
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\airline-system\register.php on line 84
+[20-Jan-2026 01:12:29 Europe/Berlin] PHP Fatal error:  Uncaught Error: mysqli_stmt::bind_param(): Argument #2 cannot be passed by reference in C:\xampp\htdocs\airline-system\register.php:84
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\airline-system\register.php on line 84
+[20-Jan-2026 01:12:29 Europe/Berlin] PHP Fatal error:  Uncaught Error: mysqli_stmt::bind_param(): Argument #2 cannot be passed by reference in C:\xampp\htdocs\airline-system\register.php:84
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\airline-system\register.php on line 84
+[20-Jan-2026 01:12:29 Europe/Berlin] PHP Fatal error:  Uncaught Error: mysqli_stmt::bind_param(): Argument #2 cannot be passed by reference in C:\xampp\htdocs\airline-system\register.php:84
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\airline-system\register.php on line 84
+[20-Jan-2026 01:12:29 Europe/Berlin] PHP Fatal error:  Uncaught Error: mysqli_stmt::bind_param(): Argument #2 cannot be passed by reference in C:\xampp\htdocs\airline-system\register.php:84
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\airline-system\register.php on line 84
+[20-Jan-2026 01:12:35 Europe/Berlin] PHP Fatal error:  Uncaught Error: mysqli_stmt::bind_param(): Argument #2 cannot be passed by reference in C:\xampp\htdocs\airline-system\register.php:84
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\airline-system\register.php on line 84
+[20-Jan-2026 01:12:36 Europe/Berlin] PHP Fatal error:  Uncaught Error: mysqli_stmt::bind_param(): Argument #2 cannot be passed by reference in C:\xampp\htdocs\airline-system\register.php:84
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\airline-system\register.php on line 84
+[20-Jan-2026 01:12:36 Europe/Berlin] PHP Fatal error:  Uncaught Error: mysqli_stmt::bind_param(): Argument #2 cannot be passed by reference in C:\xampp\htdocs\airline-system\register.php:84
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\airline-system\register.php on line 84
+[20-Jan-2026 10:32:13 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:32:16 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:32:17 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:32:17 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:32:17 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:32:21 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:34:49 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:34:50 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:34:51 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:34:54 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:34:54 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:34:55 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:34:57 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:34:58 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:34:59 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:35:02 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:35:09 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:35:09 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:35:09 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:35:09 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:37:31 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:37:34 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:37:34 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:37:42 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php:19
+Stack trace:
+#0 C:\xampp\htdocs\airline-system\db_config.php(19): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'airline_system')
+#1 C:\xampp\htdocs\airline-system\register.php(17): getDatabaseConnection()
+#2 {main}
+  thrown in C:\xampp\htdocs\airline-system\db_config.php on line 19
+[20-Jan-2026 10:42:27 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:28 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:28 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:31 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:42:31 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:42:32 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:32 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:32 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:42:32 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:42:32 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:33 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:42:33 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:42:35 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:36 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:42:36 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:42:36 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:42:36 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:42:36 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:37 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:42:37 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:42:37 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:40 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:40 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:40 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:40 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:41 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:41 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:44 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:42:44 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:42:44 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:44 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:45 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:42:45 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:42:45 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:42:45 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:42:45 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:48 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:48 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:42:48 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:42:49 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:42:49 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:42:49 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:49 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:49 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:42:49 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:42:52 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:53 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:53 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:53 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:53 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:53 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:42:56 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:42:56 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:42:57 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:42:57 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:42:57 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:42:57 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:43:00 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:43:01 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:43:01 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:45:43 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:45:46 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:45:47 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:45:47 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:45:48 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:45:48 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:45:49 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:45:50 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:45:50 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:45:51 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:45:51 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:45:52 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:45:52 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:45:52 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:45:52 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:45:53 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:45:53 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:45:54 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:45:55 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:45:55 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:45:56 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:45:57 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:45:57 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:46:00 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:46:55 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:46:56 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:46:57 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:46:59 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:46:59 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:47:01 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:47:01 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:47:01 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:47:01 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:47:03 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:47:04 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:47:04 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:47:05 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:47:05 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:47:06 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:47:08 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:47:08 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:47:08 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:47:08 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:47:08 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:47:09 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:47:09 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:47:09 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:47:10 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:47:12 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:47:12 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:47:12 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:47:13 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:47:13 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:47:13 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:47:13 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:47:14 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:47:14 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:47:16 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:47:16 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:47:17 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:47:17 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:47:18 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:47:20 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:47:20 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:47:21 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:47:21 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:47:24 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:47:25 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:51:30 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:51:34 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:51:34 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:51:34 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:51:34 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:51:35 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:51:35 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:51:35 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:51:38 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:51:38 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:51:38 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:51:38 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:51:38 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:51:39 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:51:39 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:51:39 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:51:39 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:51:39 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:51:39 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:51:42 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:51:42 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:51:43 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:51:43 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:51:43 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:51:43 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 10:51:47 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 10:51:47 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 10:51:51 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 12:08:59 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 12:09:03 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 12:09:03 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 12:09:03 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 12:09:05 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 12:09:07 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 12:09:07 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 12:09:08 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 12:09:09 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 12:09:09 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 12:09:11 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 12:09:12 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 12:09:13 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it
+[20-Jan-2026 12:09:15 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\airline-system\db_config.php on line 192
+[20-Jan-2026 12:09:15 Europe/Berlin] Failed to connect to MySQL server
+[20-Jan-2026 12:09:19 Europe/Berlin] Database Connection Failed: No connection could be made because the target machine actively refused it

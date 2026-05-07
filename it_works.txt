@@ -1,0 +1,21 @@
+Original: it works
+
+Caesar Cipher (shift=5)
+Encrypted: ny btwpx
+Decrypted: it works
+
+Vigenere Cipher (key=ETHIOPIANAIRLINES)
+Encrypted: mm dwfza
+Decrypted: it works
+
+Rail Fence Cipher (rails=3)
+Encrypted: iotwrs k
+Decrypted: it works
+
+Columnar Cipher (key=PASSPORT)
+Encrypted: TKIRSWOX
+Decrypted: ITWORKS
+
+Hill Cipher (3x3 key)
+Encrypted: GEHIIRHAE
+Decrypted: ITWORKSXX

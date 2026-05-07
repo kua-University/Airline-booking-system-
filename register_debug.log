@@ -1,0 +1,88 @@
+[2026-01-19 13:33:11] Invalid password format
+RAW: {"name":"kb","username":"yosiboy","gender":"Male","age":22,"email":"WEQUIO@gmail.com","passport_number":"1234567876543","password":"123456789"}
+PARSED: (object) array(
+   'name' => 'kb',
+   'username' => 'yosiboy',
+   'gender' => 'Male',
+   'age' => 22,
+   'email' => 'WEQUIO@gmail.com',
+   'passport_number' => '1234567876543',
+   'password' => '123456789',
+)
+
+[2026-01-19 14:02:55] Missing required fields
+RAW: 
+PARSED: NULL
+
+[2026-01-22 00:17:16] Invalid password format
+RAW: {"name":"kb","username":"yosiboy","gender":"Male","age":23,"email":"WEQUIO@gmail.com","passport_number":"12345678987654","password":"12345678"}
+PARSED: (object) array(
+   'name' => 'kb',
+   'username' => 'yosiboy',
+   'gender' => 'Male',
+   'age' => 23,
+   'email' => 'WEQUIO@gmail.com',
+   'passport_number' => '12345678987654',
+   'password' => '12345678',
+)
+
+[2026-01-22 00:17:23] Invalid password format
+RAW: {"name":"kb","username":"yosiboy","gender":"Male","age":23,"email":"WEQUIO@gmail.com","passport_number":"12345678987654","password":"12345678"}
+PARSED: (object) array(
+   'name' => 'kb',
+   'username' => 'yosiboy',
+   'gender' => 'Male',
+   'age' => 23,
+   'email' => 'WEQUIO@gmail.com',
+   'passport_number' => '12345678987654',
+   'password' => '12345678',
+)
+
+[2026-01-22 00:17:41] Invalid password format
+RAW: {"name":"kb","username":"yosiboy","gender":"Male","age":23,"email":"WEQUIO@gmail.com","passport_number":"12345678987654","password":"12345678"}
+PARSED: (object) array(
+   'name' => 'kb',
+   'username' => 'yosiboy',
+   'gender' => 'Male',
+   'age' => 23,
+   'email' => 'WEQUIO@gmail.com',
+   'passport_number' => '12345678987654',
+   'password' => '12345678',
+)
+
+[2026-04-25 07:00:28] Invalid password format
+RAW: {"name":"qwerewq","username":"qwertyu","gender":"Male","age":21,"email":"kibrealem83@gmail.com","passport_number":"12345678987654","password":"12345678"}
+PARSED: (object) array(
+   'name' => 'qwerewq',
+   'username' => 'qwertyu',
+   'gender' => 'Male',
+   'age' => 21,
+   'email' => 'kibrealem83@gmail.com',
+   'passport_number' => '12345678987654',
+   'password' => '12345678',
+)
+
+[2026-04-25 07:00:40] Invalid password format
+RAW: {"name":"qwerewq","username":"qwertyu","gender":"Male","age":21,"email":"kibrealem83@gmail.com","passport_number":"12345678987654","password":"12345678"}
+PARSED: (object) array(
+   'name' => 'qwerewq',
+   'username' => 'qwertyu',
+   'gender' => 'Male',
+   'age' => 21,
+   'email' => 'kibrealem83@gmail.com',
+   'passport_number' => '12345678987654',
+   'password' => '12345678',
+)
+
+[2026-04-25 07:01:03] Invalid password format
+RAW: {"name":"qwerewq","username":"qwertyu","gender":"Male","age":21,"email":"kibrealem83@gmail.com","passport_number":"12345678987654","password":"12345678"}
+PARSED: (object) array(
+   'name' => 'qwerewq',
+   'username' => 'qwertyu',
+   'gender' => 'Male',
+   'age' => 21,
+   'email' => 'kibrealem83@gmail.com',
+   'passport_number' => '12345678987654',
+   'password' => '12345678',
+)
+
